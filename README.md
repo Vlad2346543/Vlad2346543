@@ -21,6 +21,6 @@ JavaScript | TypeScript | React | Next.js | Node.js | MongoDB | HTML | CSS | SAS
 ![Ukrainian](https://img.shields.io/badge/Ukrainian-Native-yellow?style=flat-square)
 
 ## 📫 How to reach me
-[LinkedIn](www.linkedin.com/in/vlad-borodkin) | [Email](Email: manxeb22@gmail.com)
+[LinkedIn](www.linkedin.com/in/vlad-borodkin) | [Email](manxeb22@gmail.com)
 
 
