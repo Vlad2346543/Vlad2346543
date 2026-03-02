@@ -14,7 +14,7 @@ JavaScript | TypeScript | React | Next.js | Node.js | MongoDB | HTML | CSS | SAS
 ##💻 Featured Projects
 - [Image Search App](https://github.com/Vlad2346543/goit-js-hw-12) – a web application that allows users to search and view images in real time using API integration. Implemented dynamic rendering, responsive layout, and optimized data fetching.
 
-- [Notes App] (https://github.com/Vlad2346543/09-auth)– a full-stack application with filtering and private routes, built using Next.js and REST API. Includes authentication logic and structured data management.
+- [Notes App](https://github.com/Vlad2346543/09-auth) – a full-stack application with filtering and private routes, built using Next.js and REST API. Includes authentication logic and structured data management.
 
 ## 🗣️ Languages
 ![English](https://img.shields.io/badge/English-B1-blue?style=flat-square)
