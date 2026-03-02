@@ -1,16 +1,26 @@
 ## Hi there 👋
+Hi, I'm Vlad Borodkin
 
-<!--
-**Vlad2346543/Vlad2346543** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 About Me
 
-Here are some ideas to get you started:
+Junior Full Stack Developer & Computer Engineering student (System Programming).
+I have hands-on experience working with JavaScript, React, Node.js, and MongoDB. I build responsive web applications, integrate REST APIs, and focus on creating clean, maintainable code.
+Currently improving my skills through academic learning and practical projects, with a strong interest in developing real-world scalable applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧰 Tech Stack
+JavaScript | TypeScript | React | Next.js | Node.js | MongoDB | HTML | CSS | SASS | Git
+
+💻 Featured Projects
+https://github.com/Vlad2346543/goit-js-hw-12
+Image Search App – a web application that allows users to search and view images in real time using API integration. Implemented dynamic rendering, responsive layout, and optimized data fetching.
+https://github.com/Vlad2346543/09-auth
+Notes App – a full-stack application with filtering and private routes, built using Next.js and REST API. Includes authentication logic and structured data management.
+
+🗣️ Languages
+English B1
+Ukrainian Native
+
+📫 How to reach me
+
+LinkedIn: www.linkedin.com/in/vlad-borodkin
+Email: manxeb22@gmail.com
